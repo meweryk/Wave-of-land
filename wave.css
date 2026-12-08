@@ -36,9 +36,10 @@ p { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
 p strong { color: var(--text); }
 
 /* Навигация между проектами */
-.nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; margin: 0 0 12px; }
 .nav a {
-  flex: 1 1 180px; padding: 8px 12px; border-radius: 8px; text-align: center; text-decoration: none;
+  display: flex; align-items: center; justify-content: center; min-height: 40px; line-height: 1.25;
+  padding: 6px 10px; border-radius: 8px; text-align: center; text-decoration: none;
   background: var(--panel-2); color: var(--text); border: 1px solid var(--line-2); font-size: 13px;
 }
 .nav a:hover { background: var(--line-2); }
